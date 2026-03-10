@@ -5,6 +5,8 @@ import PartnerLogos from './components/PartnerLogos';
 import SearchSection from './components/SearchSection';
 import Benefits from './components/Benefits';
 import PopularCourses from './components/PopularCourses';
+import Testimonials from './components/Testimonials';
+import FAQ from './components/FAQ';
 import LoginPage from './components/LoginPage';
 import DashboardLayout from './components/Dashboard/DashboardLayout';
 import { supabase } from './lib/supabase';
@@ -58,6 +60,8 @@ export default function App() {
         <SearchSection />
         <Benefits />
         <PopularCourses />
+        <Testimonials />
+        <FAQ />
       </main>
       
       <footer className="py-12 text-center text-slate-400 text-sm border-t border-slate-100">
