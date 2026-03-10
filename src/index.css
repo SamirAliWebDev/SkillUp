@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #6d28d9;
+  --color-primary-dark: #5b21b6;
+  --color-bg-light: #fdfcff;
+}
+
+@layer base {
+  html, body {
+    @apply font-sans text-slate-900 antialiased bg-bg-light;
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+  
+  html::-webkit-scrollbar, 
+  body::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.purple-gradient-bg {
+  background: linear-gradient(135deg, #6d28d9 0%, #4c1d95 100%);
+}
+
+.card-shadow {
+  box-shadow: 0 10px 30px -10px rgba(109, 40, 217, 0.1);
+}
+
+/* Custom utility for other elements */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
